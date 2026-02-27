@@ -1,0 +1,3 @@
+Đặt file nhạc "perfect.mp3" vào đây.
+
+Hướng dẫn chi tiết xem file MUSIC-GUIDE.md ở thư mục gốc project.
